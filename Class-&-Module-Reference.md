@@ -8,7 +8,7 @@ The core module handles some of the basic functionality of Action.JS, like manag
 
 * **action.pageLoadTime**
 
-    *(read-only)* The time it took for Action.JS to be loaded.
+    *(read-only)* The time it took for the HTML page to be loaded.
 * **action.stage**
 
     *(read-only)* The stage object, should it need to be used directly. I don't recommend using it directly.
