@@ -82,6 +82,22 @@ The core module handles some of the basic functionality of Action.JS, like manag
     *obj (display object)*: The object to remove from the display list  
     Removes an object (see Display Objects) from the display list.
 
+* **action.addEventListener(type, handler)**
+
+    *type (string)*: The type of the event to listen for  
+    *handler (function)*: The function to handle the event  
+    Adds an event listener.
+* **action.removeEventListener(type, handler)**
+
+    *type (string)*: The type of the event being listened for  
+    *handler (function)*: The function which handles the event  
+    Removes an event listener.
+* **action.dispatchEvent(type, data)**
+
+    *type (string)*: The type of the event to dispatch  
+    *data (object)*: Any data to pass with the event; this is accessible through the event's `detail` property  
+    Dispatches an event with (optionally) some data about the event.
+
 ## Calc
 
 The calc module contains useful constants and functions for calculating things; it handles both math and physics.
@@ -138,3 +154,111 @@ The calc module contains useful constants and functions for calculating things; 
     *obj1 (display object)*: A display object  
     *obj2 (display object)*: Another display object  
     Returns true if the approximating circles of `obj1` and `obj2` are colliding. Useful for circular display objects where the bounding box is a bad approximation.
+
+## Events
+
+The events module contains all of the event type constants as well as functions for adding event listeners.
+
+### Constants
+
+* **action.events.READY** = "ready"
+
+    The ready event.
+* **action.events.LOAD** = "load"
+
+    The load event.
+* **action.events.ENTER_FRAME** = "enterframe"
+
+    The enterframe event, dispatched every frame when the frame loop is running.
+* **action.events.CLICK** = "click"
+
+    The mouse click event.
+* **action.events.MOUSE_MOVE** = "mousemove"
+
+    The mouse move event.
+* **action.events.MOUSE_DOWN** = "mousedown"
+
+    The mouse down event, dispatched when the mouse button is pressed.
+* **action.events.MOUSE_UP** = "mouseup"
+
+    The mouse up event, dispatched when the mouse button is released.
+* **action.events.MOUSE_WHEEL** = "mouse_wheel"
+
+    The mouse wheel event, dispatched when the mouse wheel is scrolled. This is implemented so as to be cross-browser compatible. The amount/direction of scroll can be found with the `detail.delta` property of the mouse event, and is positive when scrolling up and negative when scrolling down. Example:
+    ```javascript
+    action.addEventListener(action.events.MOUSE_WHEEL, function(event){
+        action.log(event.detail.delta > 0 ? "Scrolled up!" : "Scrolled down!");
+    });
+    ```
+* **action.events.KEY_DOWN** = "keydown"
+
+    The key down event, dispatched when a key is pressed.
+* **action.events.KEY_UP** = "keyup"
+
+    The key up event, dispatched when a key is released.
+
+### Methods
+
+* **action.events.click(obj, handler)**
+
+    *obj (display object)*: The display object to attach the click event handler to  
+    *handler (function)*: The function to handle the click event  
+    Attaches a click event listener to a display object.
+
+## I/O
+
+The I/O module contains information about the mouse and keyboard to make collecting input easier.
+
+### Mouse Properties
+
+* **action.mouse.x**
+
+    *(read-only)* The x position of the mouse relative to the stage.
+* **action.mouse.y**
+
+    *(read-only)* The y position of the mouse relative to the stage.
+
+### Keyboard Constants
+
+These are the key codes for various keys on the keyboard, so you don't have to memorize them.
+
+* **action.keyboard.ENTER** = 13
+* **action.keyboard.SPACEBAR** = 32
+* **action.keyboard.LEFT** = 37
+
+    The left arrow key.
+* **action.keyboard.UP** = 38
+
+    The up arrow key.
+* **action.keyboard.RIGHT** = 39
+
+    The right arrow key.
+* **action.keyboard.DOWN** = 40
+
+    The down arrow key.
+* **action.keyboard.A** = 65
+* **action.keyboard.B** = 66
+* **action.keyboard.C** = 67
+* **action.keyboard.D** = 68
+* **action.keyboard.E** = 69
+* **action.keyboard.F** = 70
+* **action.keyboard.G** = 71
+* **action.keyboard.H** = 72
+* **action.keyboard.I** = 73
+* **action.keyboard.J** = 74
+* **action.keyboard.K** = 75
+* **action.keyboard.L** = 76
+* **action.keyboard.M** = 77
+* **action.keyboard.N** = 78
+* **action.keyboard.O** = 79
+* **action.keyboard.P** = 80
+* **action.keyboard.Q** = 81
+* **action.keyboard.R** = 82
+* **action.keyboard.S** = 83
+* **action.keyboard.T** = 84
+* **action.keyboard.U** = 85
+* **action.keyboard.V** = 86
+* **action.keyboard.W** = 87
+* **action.keyboard.X** = 88
+* **action.keyboard.Y** = 89
+* **action.keyboard.Z** = 90
