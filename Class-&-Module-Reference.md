@@ -202,7 +202,7 @@ The events module contains all of the event type constants as well as functions 
 * **action.events.click(obj, handler)**
 
     *obj (display object)*: The display object to attach the click event handler to  
-    *handler (function)*: The function to handle the click event  
+    *handler (function)*: The function to handle the click event; this can optionally take the target object as a parameter  
     Attaches a click event listener to a display object.
 
 ## I/O
