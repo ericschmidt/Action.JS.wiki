@@ -76,7 +76,7 @@ The core module handles some of the basic functionality of Action.JS, like manag
 * **action.display(obj)**
 
     *obj (display object)*: The object to add to the display list  
-    Adds an object (see Display Objects) to the display list.
+    Adds an object (see [Display Objects][calc]) to the display list.
 * **action.undisplay(obj)**
 
     *obj (display object)*: The object to remove from the display list  
