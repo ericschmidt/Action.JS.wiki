@@ -1,5 +1,7 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
+[Display Objects](#display-objects)
+
 ## Core
 
 The core module handles some of the basic functionality of Action.JS, like managing the log and stage, running the frame loop, and drawing to the stage.
@@ -267,3 +269,59 @@ These are the key codes for various keys on the keyboard, so you don't have to m
 * **action.keyboard.X** = 88
 * **action.keyboard.Y** = 89
 * **action.keyboard.Z** = 90
+
+# Display Objects
+
+These are objects which can be added to the stage to be displayed.
+
+## Text
+
+This is a simple class for text areas you can place on the stage.
+
+### Constructor
+
+* **action.Text(font, text, fillStyle)**
+
+    *font (string)*: The CSS-style font to use in the text area; the default is "16pt Arial"
+    *text (string)*: The text to display
+    *fillStyle (string)*: The CSS-style fill color of the text. Default is "#000000"
+    Creates a new `action.Text` instance. Example:
+    ```javascript
+    // this will create a text area which says "Hello, world!" in green 24pt Verdana
+    var myText = new action.Text("24pt Verdana", "Hello, world!", "#007700");
+    ```
+
+### Properties
+
+* **displayed**
+    A Boolean you can use to check whether the text area is on the stage. It is not recommended to write to this variable.
+* **x**
+
+    The x position of the text area.
+* **y**
+
+    The y position of the text area.
+* **width**
+
+    The width of the text area. (*Note*: There is no height property because the height is equal to the font size)
+* **center**
+
+    A point describing the center (or anchor point) of the text area. This is the point in the text area which will be displayed at the (`x`, `y`) position on the stage.
+* **rotation**
+
+    The rotation of the text area, in degrees.
+* **font**
+
+    The CSS-style font to use in the text area; the default is "16pt Arial".
+* **text**
+
+    The text to display.
+* **fill**
+
+    The CSS-style fill color of the text. Default is "#000000".
+
+### Methods
+
+* **draw(stage)**
+
+    *stage*: The stage to draw the text area to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the text to the display list, or if you want to draw only this object, `myText.draw(action.stage)`. Usually you shouldn't need to call this directly.
