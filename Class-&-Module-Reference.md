@@ -1,7 +1,5 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
-[Display Objects](Class-&-Module-Reference#display-objects)
-
 ## Core
 
 The core module handles some of the basic functionality of Action.JS, like managing the log and stage, running the frame loop, and drawing to the stage.
@@ -78,11 +76,11 @@ The core module handles some of the basic functionality of Action.JS, like manag
 * **action.display(obj)**
 
     *obj (display object)*: The object to add to the display list  
-    Adds an object (see Display Objects) to the display list.
+    Adds an object (see [Display Objects](Class-&-Module-Reference#display-objects)) to the display list.
 * **action.undisplay(obj)**
 
     *obj (display object)*: The object to remove from the display list  
-    Removes an object (see Display Objects) from the display list.
+    Removes an object (see [Display Objects](Class-&-Module-Reference#display-objects)) from the display list.
 
 * **action.addEventListener(type, handler)**
 
