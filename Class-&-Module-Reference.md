@@ -268,6 +268,39 @@ These are the key codes for various keys on the keyboard, so you don't have to m
 * **action.keyboard.Y** = 89
 * **action.keyboard.Z** = 90
 
+## Util
+
+The util module contains various utility functions.
+
+### Properties
+
+* **action.util.browser**
+
+    This is an object describing the user's web browser, which contains the following properties:
+    * **name**: The user's browser; one of "chrome", "firefox", "opera", "safari", or "msie"
+    * **version**: The version of the user's browser
+    * **hasJava**: A Boolean which indicates if the user's browser has Java enabled
+    * **agent**: The raw user agent string
+
+### Methods
+
+* **action.util.addEventHandler(elt, type, handler)**
+
+    *elt (object)*: The object or DOM element to attach the handler to  
+    *type (string)*: The event type to listen for  
+    *handler (function)*: The function to handle the event  
+    This is a cross-browser implementation of JavaScript's `addEventListener()`.
+* **action.util.removeEventHandler(elt, type, handler)**
+
+    *elt (object)*: The object or DOM element the handler is attached to  
+    *type (string)*: The event type being listened for  
+    *handler (function)*: The function that handles the event  
+    This is a cross-browser implementation of JavaScript's `removeEventListener()`.
+* **action.util.elementPosition(elt)**
+
+    *elt (DOM element)*: The DOM element to get the position of  
+    Finds the position of a DOM element in the browser window.
+
 # Display Objects
 
 These are objects which can be added to the stage to be displayed.
@@ -301,7 +334,7 @@ This is a simple class for text areas you can place on the stage.
     The y position of the text area.
 * **width**
 
-    The width of the text area. (*Note*: There is no height property because the height is equal to the font size)
+    The width of the text area. (Note: There is no height property because the height is equal to the font size)
 * **center**
 
     A point describing the center (or anchor point) of the text area. This is the point in the text area which will be displayed at the (`x`, `y`) position on the stage.
