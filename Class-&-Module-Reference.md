@@ -1,6 +1,6 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
-[Display Objects](#display-objects)
+[Display Objects](Class-&-Module-Reference#display-objects)
 
 ## Core
 
