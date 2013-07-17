@@ -314,9 +314,9 @@ This is a simple class for text areas you can place on the stage.
 
 * **action.Text(font, text, fillStyle)**
 
-    *font (string)*: The CSS-style font to use in the text area; the default is "16pt Arial"
-    *text (string)*: The text to display
-    *fillStyle (string)*: The CSS-style fill color of the text. Default is "#000000"
+    *font (string)*: The CSS-style font to use in the text area; the default is "16pt Arial"    
+    *text (string)*: The text to display    
+    *fillStyle (string)*: The CSS-style fill color of the text. Default is "#000000"    
     Creates a new `action.Text` instance. Example:
     ```javascript
     // this will create a text area which says "Hello, world!" in green 24pt Verdana
@@ -357,3 +357,58 @@ This is a simple class for text areas you can place on the stage.
 * **draw(stage)**
 
     *stage*: The stage to draw the text area to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the text to the display list, or if you want to draw only this object, `myText.draw(action.stage)`. Usually you shouldn't need to call this directly.
+
+## Rectangle
+
+This is a simple class for creating rectangles.
+
+### Constructor
+
+* **action.Rectangle(width, height, fillStyle)**
+
+    *width (number)*: The width of the rectangle    
+    *height (number)*: The height of the rectangle    
+    *fillStyle (string)*: The CSS-style fill color of the text. Default is "#000000"
+    Creates a new `action.Rectangle` instance. Example:
+    ```javascript
+    // this will create a red 100x200 rectangle
+    var myRect = new action.Rectangle(100, 200, "#770000");
+    ```
+
+### Properties
+
+* **displayed**
+    A Boolean you can use to check whether the rectangle is on the stage. It is not recommended to write to this variable.
+* **x**
+
+    The x position of the rectangle.
+* **y**
+
+    The y position of the rectangle.
+* **width**
+
+    The width of the rectangle.
+* **height**
+
+    The height of the rectangle.
+* **center**
+
+    A point describing the center (or anchor point) of the rectangle. This is the point in the rectangle which will be displayed at the (`x`, `y`) position on the stage.
+* **scaleX**
+
+    The scale of the rectangle in the x-direction, where 1 means its width on the screen is equal to its `width` property.
+* **scaleY**
+
+    The scale of the rectangle in the y-direction, where 1 means its height on the screen is equal to its `height` property.
+* **rotation**
+
+    The rotation of the rectangle, in degrees.
+* **fill**
+
+    The CSS-style fill color of the rectangle. Default is "#000000".
+
+### Methods
+
+* **draw(stage)**
+
+    *stage*: The stage to draw the rectangle to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the rectangle to the display list, or if you want to draw only this object, `myRect.draw(action.stage)`. Usually you shouldn't need to call this directly.
