@@ -279,6 +279,7 @@ The util module contains various utility functions.
     This is an object describing the user's web browser, which contains the following properties:
     * **name**: The user's browser; one of "chrome", "firefox", "opera", "safari", or "msie"
     * **version**: The version of the user's browser
+    * **os**: The user's operating system; one of "windows", "mac", "iOS", "linux", or "unknown"
     * **hasJava**: A Boolean which indicates if the user's browser has Java enabled
     * **agent**: The raw user agent string
 
