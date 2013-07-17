@@ -2,4 +2,4 @@ Here is anything and everything related to getting Action.JS working and using i
 
 * [[Getting Started]] (coming soon)
 * [[Building from Source]]
-* [[Class & Module Reference]] (in progress)
+* [[Class & Module Reference]]
