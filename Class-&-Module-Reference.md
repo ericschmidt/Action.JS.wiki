@@ -338,7 +338,7 @@ This is a simple class for text areas you can place on the stage.
     The width of the text area. (Note: There is no height property because the height is equal to the font size)
 * **center**
 
-    A point describing the center (or anchor point) of the text area. This is the point in the text area which will be displayed at the (`x`, `y`) position on the stage.
+    A point describing the center (or anchor point) of the text area. This is the point on the text area which will be displayed at the (`x`, `y`) position on the stage.
 * **rotation**
 
     The rotation of the text area, in degrees.
@@ -368,7 +368,7 @@ This is a simple class for creating rectangles.
 
     *width (number)*: The width of the rectangle    
     *height (number)*: The height of the rectangle    
-    *fillStyle (string)*: The CSS-style fill color of the text. Default is "#000000"
+    *fillStyle (string)*: The CSS-style fill color of the text. Default is "#000000"    
     Creates a new `action.Rectangle` instance. Example:
     ```javascript
     // this will create a red 100x200 rectangle
@@ -393,7 +393,7 @@ This is a simple class for creating rectangles.
     The height of the rectangle.
 * **center**
 
-    A point describing the center (or anchor point) of the rectangle. This is the point in the rectangle which will be displayed at the (`x`, `y`) position on the stage.
+    A point describing the center (or anchor point) of the rectangle. This is the point on the rectangle which will be displayed at the (`x`, `y`) position on the stage.
 * **scaleX**
 
     The scale of the rectangle in the x-direction, where 1 means its width on the screen is equal to its `width` property.
@@ -412,3 +412,163 @@ This is a simple class for creating rectangles.
 * **draw(stage)**
 
     *stage*: The stage to draw the rectangle to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the rectangle to the display list, or if you want to draw only this object, `myRect.draw(action.stage)`. Usually you shouldn't need to call this directly.
+
+## Image
+
+This is a class for displaying static images.
+
+### Constructor
+
+* **action.Image(src)**
+
+    *src (string)*: The location of the image file    
+    Creates a new `action.Image` instance. PNGs are recommended because they support transparency! Example:
+    ```javascript
+    // this will load the file 'images/myImage.png'
+    var myImage = new action.Image("images/myImage.png");
+    ```
+
+### Properties
+
+* **displayed**
+    A Boolean you can use to check whether the image is on the stage. It is not recommended to write to this variable.
+* **x**
+
+    The x position of the image.
+* **y**
+
+    The y position of the image.
+* **width**
+
+    The width of the image.
+* **height**
+
+    The height of the image.
+* **center**
+
+    A point describing the center (or anchor point) of the image. This is the point on the image which will be displayed at the (`x`, `y`) position on the stage.
+* **scaleX**
+
+    The scale of the image in the x-direction, where 1 means its width on the screen is equal to its `width` property.
+* **scaleY**
+
+    The scale of the image in the y-direction, where 1 means its height on the screen is equal to its `height` property.
+* **rotation**
+
+    The rotation of the image, in degrees.
+
+### Methods
+
+* **draw(stage)**
+
+    *stage*: The stage to draw the image to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the image to the display list, or if you want to draw only this object, `myImage.draw(action.stage)`. Usually you shouldn't need to call this directly.
+
+## Animation
+
+This is a class for displaying animations. They are loaded and stored as spritesheets, and the frames should be placed horizontally in order for the animation to play properly. Animations are automatically looped.
+
+### Constructor
+
+* **action.Animation(spritesheet, spriteWidth, spriteHeight)**
+
+    *spritesheet (string)*: The location of the image file for the spritesheet    
+    *spriteWidth (number)*: The width of one frame of the sprite (this should be constant)    
+    *spriteHeight (number)*: The height of one frame of the sprite (this should be constant)    
+    Creates a new `action.Animation` instance. PNGs are again recommended because they support transparency! Example:
+    ```javascript
+    // this will load the spritesheet 'assets/test_sprite.png', and we tell it one frame is 100x100
+    var myAnim = new action.Animation("assets/test_sprite.png", 100, 100);
+    ```
+
+### Properties
+
+* **displayed**
+    A Boolean you can use to check whether the animation is on the stage. It is not recommended to write to this variable.
+* **x**
+
+    The x position of the animation.
+* **y**
+
+    The y position of the animation.
+* **width**
+
+    The width of the animation; this is set to the `spriteWidth` parameter of the constructor
+* **height**
+
+    The height of the animation; this is set to the `spriteHeight` parameter of the constructor
+* **center**
+
+    A point describing the center (or anchor point) of the animation. This is the point on the animation which will be displayed at the (`x`, `y`) position on the stage.
+* **scaleX**
+
+    The scale of the animation in the x-direction, where 1 means its width on the screen is equal to its `width` property.
+* **scaleY**
+
+    The scale of the animation in the y-direction, where 1 means its height on the screen is equal to its `height` property.
+* **rotation**
+
+    The rotation of the animation, in degrees.
+
+### Methods
+
+* **draw(stage)**
+
+    *stage*: The stage to draw the animation to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the animation to the display list, or if you want to draw only this object, `myAnim.draw(action.stage)`. Usually you shouldn't need to call this directly.
+
+## Sprite
+
+A sprite is a display object that can have multiple states, each of which is a basic display object (Rectangle, Image, Animation). They can be used for characters in games for example, to store multiple animations for different actions.
+
+### Constructor
+
+* **action.Sprite()**
+
+    Creates a new `action.Sprite` instance.
+
+### Properties
+
+* **displayed**
+    A Boolean you can use to check whether the sprite is on the stage. It is not recommended to write to this variable.
+* **x**
+
+    The x position of the sprite.
+* **y**
+
+    The y position of the sprite.
+* **width**
+
+    The width of the sprite
+* **height**
+
+    The height of the sprite
+* **center**
+
+    A point describing the center (or anchor point) of the sprite. This is the point on the sprite which will be displayed at the (`x`, `y`) position on the stage.
+* **scaleX**
+
+    The scale of the sprite in the x-direction, where 1 means its width on the screen is equal to its `width` property.
+* **scaleY**
+
+    The scale of the sprite in the y-direction, where 1 means its height on the screen is equal to its `height` property.
+* **rotation**
+
+    The rotation of the sprite, in degrees.
+
+### Methods
+
+* **addState(name, obj)**
+
+    *name (string)*: An identifying name for this state (for example, 'walk', 'jump', 'crouch', etc)    
+    *obj (display object)*: The display object to use as this state    
+    Adds a state to the sprite. **Note:** A display object can be in at most 1 sprite, as the sprite stores and uses a reference to the display object.
+* **removeState(name)**
+
+    *name (string)*: The identifying name of the state to be removed    
+    Removes a state from the sprite.
+* **show(name)**
+
+    *name (string)*: The identifying name of the state to show    
+    Displays a certain state of the sprite.
+* **draw(stage)**
+
+    *stage*: The stage to draw the sprite to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the sprite to the display list, or if you want to draw only this object, `mySprite.draw(action.stage)`. Usually you shouldn't need to call this directly.
