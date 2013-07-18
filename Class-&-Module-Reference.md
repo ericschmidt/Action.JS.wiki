@@ -381,7 +381,7 @@ This is a simple class for creating rectangles.
 
     *width (number)*: The width of the rectangle    
     *height (number)*: The height of the rectangle    
-    *fillStyle (string)*: The CSS-style fill color of the text. Default is "#000000"    
+    *fillStyle (string)*: The CSS-style fill color of the rectangle. Default is "#000000"    
     Creates a new `action.Rectangle` instance. Example:
     ```javascript
     // this will create a red 100x200 rectangle
