@@ -522,6 +522,9 @@ This is a class for displaying animations. They are loaded and stored as sprites
 * **rotation**
 
     The rotation of the animation, in degrees.
+* **src**
+
+    The location of the image file for the spritesheet; initially set to the `spritesheet` parameter of the constructor.
 
 ### Methods
 
