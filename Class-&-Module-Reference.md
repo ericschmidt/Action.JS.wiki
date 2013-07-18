@@ -307,6 +307,8 @@ The util module contains various utility functions.
     var MyClass = action.util.extend(action.Sprite, function(speed){
         this.speed = speed;
     });
+    // now we can make an instance of 'MyClass'
+    var myObject = new MyClass(5);
     ```
 * **action.util.elementPosition(elt)**
 
