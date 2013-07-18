@@ -297,6 +297,17 @@ The util module contains various utility functions.
     *type (string)*: The event type being listened for  
     *handler (function)*: The function that handles the event  
     This is a cross-browser implementation of JavaScript's `removeEventListener()`.
+* **action.util.extend(baseClass, childConstructor)**
+
+    *baseClass (function)*: The base class to extend   
+    *childConstructor (function)*: The function that will serve as the constructor of the child class    
+    Extends a class. For example:
+    ```javascript
+    // this will extend the action.Sprite class to include a property called 'speed'
+    var MyClass = action.util.extend(action.Sprite, function(speed){
+        this.speed = speed;
+    });
+    ```
 * **action.util.elementPosition(elt)**
 
     *elt (DOM element)*: The DOM element to get the position of  
