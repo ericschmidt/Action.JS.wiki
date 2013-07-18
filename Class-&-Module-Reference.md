@@ -467,6 +467,9 @@ This is a class for displaying static images.
 * **rotation**
 
     The rotation of the image, in degrees.
+* **src**
+
+    The location of the image file. This is initially set to the `src` parameter of the constructor.
 
 ### Methods
 
