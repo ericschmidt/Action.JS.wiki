@@ -310,6 +310,11 @@ The util module contains various utility functions.
     // now we can make an instance of 'MyClass' with a speed of 5
     var myObject = new MyClass(5);
     ```
+* **action.util.arrayRemove(arr, obj)**
+
+    *arr (array)*: The array to remove an object from    
+    *obj (object)*: The object to remove    
+    Removes a specified object from an array.
 * **action.util.elementPosition(elt)**
 
     *elt (DOM element)*: The DOM element to get the position of  
@@ -584,7 +589,7 @@ A sprite is a display object that can have multiple states, each of which is a b
 
     *name (string)*: The identifying name of the state to be removed    
     Removes a state from the sprite.
-* **show(name)**
+* **showState(name)**
 
     *name (string)*: The identifying name of the state to show    
     Displays a certain state of the sprite.
