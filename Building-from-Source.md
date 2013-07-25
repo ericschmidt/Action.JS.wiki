@@ -2,7 +2,7 @@ The source files of Action.JS are conveniently split up and organized to make th
 
 ### Manual Concatenation
 
-I don't know why you'd want to do this, but if you have no other means of putting all the source files together, you could always make a main `action.js` file and then copy and paste the contents of all of the source files into it. I don't recommend this.
+I don't know why you'd want to do this, but if you have no other means of putting all the source files together, you could always make a main `action.js` file and then copy and paste the contents of all of the source files into it. I don't recommend this, it'll be tedious and annoying.
 
 ### Automatic Concatenation
 
