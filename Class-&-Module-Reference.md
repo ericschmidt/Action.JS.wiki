@@ -1,5 +1,7 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
+**This list is currently up-to-date!**
+
 ## Core
 
 The core module handles some of the basic functionality of Action.JS, like managing the log and stage, running the frame loop, and drawing to the stage.
