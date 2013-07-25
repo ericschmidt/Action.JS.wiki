@@ -476,7 +476,7 @@ This is a class for displaying static images.
     The rotation of the image, in degrees.
 * **src**
 
-    The location of the image file. This is initially set to the `src` parameter of the constructor.
+    The location of the image file. This is initially set to the `src` parameter of the constructor. Resetting this variable immediately starts loading the specified image.
 
 ### Methods
 
