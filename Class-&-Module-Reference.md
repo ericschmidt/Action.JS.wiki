@@ -480,6 +480,11 @@ This is a class for displaying static images.
 
 ### Methods
 
+* **load(handler)**
+
+    *handler (function)*: The load event handler    
+    Adds an event handler which is called when the image file has finished loading.
+
 * **draw(stage)**
 
     *stage*: The stage to draw the image to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the image to the display list, or if you want to draw only this object, `myImage.draw(action.stage)`. Usually you shouldn't need to call this directly.
