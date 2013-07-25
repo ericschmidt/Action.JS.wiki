@@ -84,10 +84,10 @@ The core module handles some of the basic functionality of Action.JS, like manag
     This can be used to quickly set the title of the window. It's handy to use for the title of your application.
 * **action.clearStage()**
 
-    Clears the stage. This is called automatically before every frame is rendered if a frame loop is running.
+    Clears the stage. This is called automatically before every frame is rendered if the frame loop is running.
 * **action.drawAll()**
 
-    Draws all of the items on the display list to the stage.
+    Draws all of the items on the display list to the stage. This is also called automatically every frame if the frame loop is running.
 * **action.display(obj)**
 
     *obj (display object)*: The object to add to the display list  
