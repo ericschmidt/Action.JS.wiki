@@ -2,6 +2,19 @@ Here is a list of all of the classes/modules in Action.JS and all of their publi
 
 **This list is currently up-to-date!**
 
+Quick Navigation:
+* [Core](Class-&-Module-Reference#core)
+* [Calc](Class-&-Module-Reference#calc)
+* [Events](Class-&-Module-Reference#events)
+* [I/O](Class-&-Module-Reference#io)
+* [Util](Class-&-Module-Reference#util)
+* [Display Objects](Class-&-Module-Reference#display-objects)    
+    * [Text](Class-&-Module-Reference#text)
+    * [Rectangle](Class-&-Module-Reference#rectangle)
+    * [Image](Class-&-Module-Reference#image)
+    * [Animation](Class-&-Module-Reference#animation)
+    * [Sprite](Class-&-Module-Reference#sprite)
+
 ## Core
 
 The core module handles some of the basic functionality of Action.JS, like managing the log and stage, running the frame loop, and drawing to the stage.
