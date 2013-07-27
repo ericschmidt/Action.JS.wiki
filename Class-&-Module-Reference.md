@@ -316,7 +316,7 @@ The util module contains various utility functions.
 
     *src (string)*: The location of the file to load    
     *callback (function)*: The function to run once the file is loaded    
-    *last (Boolean) (optional)*: Specifies whether to insert the new script last (true) or first (false) on the DOM   
+    *last (Boolean) (optional)*: Specifies whether to insert the new script last (true) or first (false) on the DOM; default is false   
     Loads an external script, calling the callback once it has been fully loaded.
 * **action.util.extend(baseClass, childConstructor)**
 
