@@ -1,6 +1,6 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
-**This list is currently up-to-date!**
+This list is currently **more** up-to-date than the repo.
 
 Quick Navigation:
 * [Core](Class-&-Module-Reference#core)
@@ -312,6 +312,12 @@ The util module contains various utility functions.
     *type (string)*: The event type being listened for  
     *handler (function)*: The function that handles the event  
     This is a cross-browser implementation of JavaScript's `removeEventListener()`.
+* **action.util.include(src, callback, last)**
+
+    *src (string)*: The location of the file to load    
+    *callback (function)*: The function to run once the file is loaded    
+    *last (Boolean) (optional)*: Specifies whether to insert the new script last (true) or first (false) on the DOM   
+    Loads an external script, calling the callback once it has been fully loaded.
 * **action.util.extend(baseClass, childConstructor)**
 
     *baseClass (function)*: The base class to extend   
