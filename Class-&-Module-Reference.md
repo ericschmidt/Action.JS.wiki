@@ -1,6 +1,6 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
-This list is currently **more** up-to-date than the repo.
+This list is currently **up-to-date** with the repo.
 
 Quick Navigation:
 * [Core](Class-&-Module-Reference#core)
