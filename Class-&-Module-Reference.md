@@ -561,6 +561,9 @@ This is a class for displaying animations. They are loaded and stored as sprites
 * **src**
 
     The location of the image file for the spritesheet; initially set to the `spritesheet` parameter of the constructor.
+* **playing**
+
+    *(read-only)* A Boolean indicating whether or not the animation is currently playing
 
 ### Methods
 
