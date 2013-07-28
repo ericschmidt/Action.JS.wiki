@@ -564,6 +564,13 @@ This is a class for displaying animations. They are loaded and stored as sprites
 
 ### Methods
 
+* **play(loop)**
+
+    *loop (Boolean)*: Whether or not to loop the animation; default is false    
+    Plays the animation.
+* **stop()**
+
+    Stops the animation.
 * **draw(stage)**
 
     *stage*: The stage to draw the animation to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the animation to the display list, or if you want to draw only this object, `myAnim.draw(action.stage)`. Usually you shouldn't need to call this directly.
