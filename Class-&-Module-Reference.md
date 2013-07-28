@@ -1,6 +1,6 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
-This list is currently **up-to-date** with the repo.
+This list is currently **more** up-to-date than the repo.
 
 Quick Navigation:
 * [Core](Class-&-Module-Reference#core)
@@ -555,6 +555,9 @@ This is a class for displaying animations. They are loaded and stored as sprites
 * **rotation**
 
     The rotation of the animation, in degrees.
+* **numFrames**
+
+    *(read-only)* The number of frames in the animation.
 * **src**
 
     The location of the image file for the spritesheet; initially set to the `spritesheet` parameter of the constructor.
