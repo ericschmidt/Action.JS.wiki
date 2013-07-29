@@ -96,6 +96,9 @@ The core module handles some of the basic functionality of Action.JS, like manag
 
     *obj (display object)*: The object to remove from the display list  
     Removes an object (see [Display Objects](Class-&-Module-Reference#display-objects)) from the display list.
+* **action.emptyDisplay()**
+
+    Removes everything from the display list.
 
 * **action.addEventListener(type, handler)**
 
