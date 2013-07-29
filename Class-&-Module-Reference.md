@@ -396,7 +396,8 @@ This is a simple class for text areas you can place on the stage.
 
 * **draw(stage)**
 
-    *stage*: The stage to draw the text area to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the text to the display list, or if you want to draw only this object, `myText.draw(action.stage)`. Usually you shouldn't need to call this directly.
+    *stage*: The stage to draw the text area to    
+    This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the text to the display list, or if you want to draw only this object, `myText.draw(action.stage)`. Usually you shouldn't need to call this directly.
 
 ## Rectangle
 
@@ -452,7 +453,8 @@ This is a simple class for creating rectangles.
 
 * **draw(stage)**
 
-    *stage*: The stage to draw the rectangle to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the rectangle to the display list, or if you want to draw only this object, `myRect.draw(action.stage)`. Usually you shouldn't need to call this directly.
+    *stage*: The stage to draw the rectangle to    
+    This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the rectangle to the display list, or if you want to draw only this object, `myRect.draw(action.stage)`. Usually you shouldn't need to call this directly.
 
 ## Image
 
@@ -511,7 +513,8 @@ This is a class for displaying static images.
 
 * **draw(stage)**
 
-    *stage*: The stage to draw the image to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the image to the display list, or if you want to draw only this object, `myImage.draw(action.stage)`. Usually you shouldn't need to call this directly.
+    *stage*: The stage to draw the image to    
+    This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the image to the display list, or if you want to draw only this object, `myImage.draw(action.stage)`. Usually you shouldn't need to call this directly.
 
 ## Animation
 
@@ -584,7 +587,8 @@ This is a class for displaying animations. They are loaded and stored as sprites
     Adds an event handler which is called when the image file for the spritesheet has finished loading.
 * **draw(stage)**
 
-    *stage*: The stage to draw the animation to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the animation to the display list, or if you want to draw only this object, `myAnim.draw(action.stage)`. Usually you shouldn't need to call this directly.
+    *stage*: The stage to draw the animation to    
+    This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the animation to the display list, or if you want to draw only this object, `myAnim.draw(action.stage)`. Usually you shouldn't need to call this directly.
 
 ## Sprite
 
@@ -643,4 +647,5 @@ A sprite is a display object that can have multiple states, each of which is a b
     Displays a certain state of the sprite.
 * **draw(stage)**
 
-    *stage*: The stage to draw the sprite to. This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the sprite to the display list, or if you want to draw only this object, `mySprite.draw(action.stage)`. Usually you shouldn't need to call this directly.
+    *stage*: The stage to draw the sprite to    
+    This is called automatically every frame when a frame loop is running; if you are not using a frame loop, you can either call the main `action.drawAll()` function if you've added the sprite to the display list, or if you want to draw only this object, `mySprite.draw(action.stage)`. Usually you shouldn't need to call this directly.
