@@ -365,6 +365,7 @@ This is a simple class for text areas you can place on the stage.
 ### Properties
 
 * **displayed**
+
     A Boolean you can use to check whether the text area is on the stage. It is not recommended to write to this variable.
 * **x**
 
@@ -417,6 +418,7 @@ This is a simple class for creating rectangles.
 ### Properties
 
 * **displayed**
+
     A Boolean you can use to check whether the rectangle is on the stage. It is not recommended to write to this variable.
 * **x**
 
@@ -470,6 +472,7 @@ This is a class for displaying static images.
 ### Properties
 
 * **displayed**
+
     A Boolean you can use to check whether the image is on the stage. It is not recommended to write to this variable.
 * **x**
 
@@ -530,6 +533,7 @@ This is a class for displaying animations. They are loaded and stored as sprites
 ### Properties
 
 * **displayed**
+
     A Boolean you can use to check whether the animation is on the stage. It is not recommended to write to this variable.
 * **x**
 
@@ -595,6 +599,7 @@ A sprite is a display object that can have multiple states, each of which is a b
 ### Properties
 
 * **displayed**
+
     A Boolean you can use to check whether the sprite is on the stage. It is not recommended to write to this variable.
 * **x**
 
