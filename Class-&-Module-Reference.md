@@ -223,6 +223,12 @@ The events module contains all of the event type constants as well as functions 
 * **action.events.TOUCH_END** = "touch_end"
 
     The touch end event, for use on mobile devices. Its usual properties ([see TouchEvent reference here](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent)) are accessible through the `detail` property of the event.
+* **action.events.DEVICE_MOTION** = "devicemotion"
+
+    The device motion event, for use on mobile devices.
+* **action.events.DEVICE_ORIENTATION** = "deviceorientation"
+
+    The device orientation event, for use on mobile devices; fired when the device's orientation changes.
 
 ### Methods
 
