@@ -1,6 +1,6 @@
 Here is a list of all of the classes/modules in Action.JS and all of their public constants/properties/methods.
 
-This list is currently **up-to-date** with the repo.
+This list is currently **more ** up-to-date than the repo.
 
 Quick Navigation:
 * [Core](Class-&-Module-Reference#core)
@@ -214,19 +214,30 @@ The events module contains all of the event type constants as well as functions 
 * **action.events.KEY_UP** = "keyup"
 
     The key up event, dispatched when a key is released.
+* **action.events.TOUCH_START** = "touch_start"
+
+    The touch start event, for use on mobile devices. Its usual properties ([see TouchEvent reference here](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent)) are accessible through the `detail` property of the event.
+* **action.events.TOUCH_MOVE** = "touch_move"
+
+    The touch move event, for use on mobile devices. Its usual properties ([see TouchEvent reference here](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent)) are accessible through the `detail` property of the event.
+* **action.events.TOUCH_END** = "touch_end"
+
+    The touch end event, for use on mobile devices. Its usual properties ([see TouchEvent reference here](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent)) are accessible through the `detail` property of the event.
 
 ### Methods
 
-* **action.events.click(obj, handler)**
+* **action.events.bind(obj, type, handler)**
 
-    *obj (display object)*: The display object to attach the click event handler to  
-    *handler (function)*: The function to handle the click event; this can optionally take the target object as a parameter  
-    Attaches a click event listener to a display object.
-* **action.events.hover(obj, handler)**
+    *obj (display object)*: The display object to attach the event handler to  
+    *type (string)*: The type of the event to listen for    
+    *handler (function)*: The function to handle the event; this can optionally take the target object as a parameter  
+    Attaches an event listener to a display object.
+* **action.events.unbind(obj, type, handler)**
 
-    *obj (display object)*: The display object to attach the hover event handler to  
-    *handler (function)*: The function to handle the click event; this can optionally take the target object as a parameter  
-    Attaches a hover event listener to a display object; the handler is called whenever the mouse moves on the object.
+    *obj (display object)*: The display object the event handler is attached to  
+    *type (string)*: The type of the event being listened for    
+    *handler (function)*: The function handling the event    
+    Removes an event listener from a display object.
 
 ## I/O
 
