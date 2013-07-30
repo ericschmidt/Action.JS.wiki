@@ -185,6 +185,9 @@ The events module contains all of the event type constants as well as functions 
 * **action.events.LOAD** = "load"
 
     The load event.
+* **action.events.RESIZE** = "resize"
+
+    The resize event, dispatched when the browser window is resized.
 * **action.events.ENTER_FRAME** = "enterframe"
 
     The enterframe event, dispatched every frame when the frame loop is running.
@@ -228,7 +231,7 @@ The events module contains all of the event type constants as well as functions 
     The device motion event, for use on mobile devices.
 * **action.events.DEVICE_ORIENTATION** = "deviceorientation"
 
-    The device orientation event, for use on mobile devices; fired when the device's orientation changes.
+    The device orientation event, for use on mobile devices; dispatched when the device's orientation changes.
 
 ### Methods
 
